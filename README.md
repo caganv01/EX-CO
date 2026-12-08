@@ -5,7 +5,7 @@
 <a id="turkce"></a>
 ## Türkçe
 
-Üyesi olduğum IAESTE kulübünün, üniversitemizdeki **“Kulüpler Buluşuyor” haftasında** standını ziyaret edenler için hazırladığım küçük bir ülke tahmin oyunu.
+Üyesi olduğum IAESTE kulübünün, üniversitemizdeki **“Kulüpler Buluşuyor” haftasında** standını ziyaret edenler için hazırladığımız küçük bir ülke tahmin oyunu.
 
 Oyuncular ipuçlarından ülkeyi bulmaya çalışır, dört seçenekli soruları yanıtlar ve puan toplar. HTML, CSS ve JavaScript ile geliştirildi.
 
