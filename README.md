@@ -1,55 +1,50 @@
 # EX-CO
 
-Ülke tahmin kart oyunu — gizemli ipuçlarından hangi ülkeden bahsedildiğini tahmin et.
+[Türkçe](#turkce) · [English](#english)
 
-## Dosya yapısı
+<a id="turkce"></a>
+## Türkçe
 
-- `index.html` — markup (lobby fan, modal, quiz, end screen)
-- `styles.css` — tüm görsel stiller
-- `app.js` — quiz mantığı, state, event'ler
-- `questions.json` — 30 soruluk havuz + 5 troll soru
+Üyesi olduğum IAESTE kulübünün, üniversitemizdeki **“Kulüpler Buluşuyor” haftasında** standını ziyaret edenler için hazırladığım küçük bir ülke tahmin oyunu.
 
-## Çalıştırma
+Oyuncular ipuçlarından ülkeyi bulmaya çalışır, dört seçenekli soruları yanıtlar ve puan toplar. HTML, CSS ve JavaScript ile geliştirildi.
 
-`app.js` `questions.json`'u `fetch()` ile yüklediği için **`file://` üzerinden açmayın** — local server gerekli:
+### Çalıştırma
 
-```powershell
-# Python varsa
+Python kuruluysa repo klasöründe şu komutu çalıştır:
+
+```sh
 python -m http.server 8000
-
-# veya Node varsa
-npx serve .
 ```
 
-Sonra `http://localhost:8000` adresinden açın.
+Tarayıcıda [localhost:8000](http://localhost:8000) adresini aç.
 
-VS Code kullanıyorsanız "Live Server" eklentisi de çalışır.
+Sorular [questions.json](questions.json) dosyasında, oyun mantığı [app.js](app.js) dosyasında bulunur.
 
-## Oyun akışı
+### Lisans
 
-1. Lobby'de 4 kart yelpaze — herhangi birine dokun
-2. "Oyuna Başlamak İster misin?" modal → **Evet, Başla**
-3. 10 soru: pool'dan rastgele 9 + troll'den rastgele 1 (toplam 10), karıştırılmış sırayla
-4. Her soru 4 şıklı, doğru cevap altın highlight, yanlış cevap kırmızı + doğru cevap altın
-5. Cevap sonrası ülke siluetli reveal şeridi + puan animasyonu
-6. Bitiş ekranı: skora göre 4 farklı mesaj
+[MIT](LICENSE)
 
-## Soru havuzunu özelleştirme
+---
 
-`questions.json` içindeki `pool` veya `troll` dizisine yeni nesne ekleyin:
+## English
 
-```json
-{
-  "cat": "Kategori",
-  "title": "Başlık",
-  "clue": "İpucu metni...",
-  "prompt": "Sence hangi ülke?",
-  "answer": "Doğru cevap",
-  "options": ["A şıkkı", "B şıkkı", "C şıkkı", "D şıkkı"],
-  "silh": "<svg>...</svg>",
-  "facts": [["Başkent", "..."], ["İlginç", "..."]],
-  "pts": 3
-}
+A small country-guessing game I created for visitors to my university's **IAESTE club stand during “Kulüpler Buluşuyor” week**.
+
+Players identify countries from clues, answer multiple-choice questions with four options, and earn points. Built with HTML, CSS, and JavaScript.
+
+### Run
+
+With Python installed, run this command in the repository directory:
+
+```sh
+python -m http.server 8000
 ```
 
-`options` içindeki sıra her oyunda karıştırılır. `answer` `options`'ın içinde olmalı.
+Open [localhost:8000](http://localhost:8000) in your browser.
+
+Questions are stored in [questions.json](questions.json), and the game logic is in [app.js](app.js).
+
+### License
+
+[MIT](LICENSE)
